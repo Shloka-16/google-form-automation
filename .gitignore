@@ -1,0 +1,6 @@
+venv/
+credentials.json
+__pycache__/
+*.pyc
+filled_forms/
+g-1145-unlocked.pdf

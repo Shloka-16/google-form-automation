@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Filled Forms Dashboard</title>
+</head>
+<body>
+    <h1>Recently Filled Forms</h1>
+    <table border="1">
+        <tr>
+            <th>Filename</th>
+            <th>Date Created</th>
+            <th>Download</th>
+        </tr>
+        {% for file in files %}
+        <tr>
+            <td>{{ file.name }}</td>
+            <td>{{ file.date }}</td>
+            <td><a href="{{ url_for('static', filename='filled_forms/' ~ file.name) }}" download>Download</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
